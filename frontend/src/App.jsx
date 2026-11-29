@@ -1,6 +1,7 @@
 import { useState } from "react";
 
 import Navbar from "./components/Navbar";
+import SiteFooter from "./components/SiteFooter";
 import Home from "./pages/Home";
 import Login from "./pages/Login";
 import Signup from "./pages/Signup";
@@ -427,6 +428,8 @@ function App() {
           <PostJob />
         </ProtectedRoute>
       )}
+
+      <SiteFooter setPage={setPage} />
     </>
   );
 }

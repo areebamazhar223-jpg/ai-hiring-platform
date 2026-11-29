@@ -36,7 +36,6 @@ function Home({ setPage }) {
                   onClick={() => setPage("jobs")}
                 >
                   Explore Jobs
-                  <span>→</span>
                 </button>
 
                 <button
@@ -49,9 +48,9 @@ function Home({ setPage }) {
               </div>
 
               <div className="hero-trust">
-                <span>✓ AI Job Matching</span>
-                <span>✓ Smart CV Analysis</span>
-                <span>✓ Easy Applications</span>
+                <span>AI Job Matching</span>
+                <span>Smart CV Analysis</span>
+                <span>Easy Applications</span>
               </div>
 
             </div>
@@ -62,106 +61,18 @@ function Home({ setPage }) {
 
               <div className="hero-visual">
 
-                <div className="ai-dashboard-card">
-
-                  <div className="ai-card-header">
-
-                    <div>
-                      <small>AI MATCHING</small>
-
-                      <h5>Your Job Match</h5>
-                    </div>
-
-                    <span className="live-badge">
-                      ● Live
-                    </span>
-
-                  </div>
-
-                  <div className="match-main">
-
-                    <div className="match-circle">
-                      <strong>92%</strong>
-                      <span>Match</span>
-                    </div>
-
-                    <div>
-
-                      <h5>Full Stack Developer</h5>
-
-                      <p>Tech Solutions</p>
-
-                      <span className="location-text">
-                        📍 Remote
-                      </span>
-
-                    </div>
-
-                  </div>
-
-                  <div className="skill-match-list">
-
-                    <div className="skill-match">
-                      <span>React</span>
-                      <b>✓</b>
-                    </div>
-
-                    <div className="skill-match">
-                      <span>Node.js</span>
-                      <b>✓</b>
-                    </div>
-
-                    <div className="skill-match">
-                      <span>MongoDB</span>
-                      <b>✓</b>
-                    </div>
-
-                    <div className="skill-match missing">
-                      <span>Docker</span>
-                      <b>+</b>
-                    </div>
-
-                  </div>
-
-                  <button
-                    className="ai-view-btn"
-                    onClick={() => setPage("jobs")}
-                  >
-                    View Matching Jobs →
-                  </button>
-
-                </div>
-
-                <div className="floating-card floating-card-one">
-
-                  <span className="floating-icon">
-                    ✓
-                  </span>
-
-                  <div>
-                    <strong>CV Analyzed</strong>
-
-                    <small>
-                      14 skills detected
-                    </small>
-                  </div>
-
-                </div>
-
-                <div className="floating-card floating-card-two">
-
-                  <span className="floating-icon">
-                    AI
-                  </span>
-
-                  <div>
-                    <strong>Smart Match</strong>
-
-                    <small>
-                      Personalized results
-                    </small>
-                  </div>
-
+                <div className="opportunity-art" aria-hidden="true">
+                  <div className="art-glow"></div>
+                  <div className="art-orbit art-orbit-wide"></div>
+                  <div className="art-orbit art-orbit-tall"></div>
+                  <div className="art-center"></div>
+                  <div className="art-satellite satellite-one"><span></span></div>
+                  <div className="art-satellite satellite-two"><span></span></div>
+                  <div className="art-satellite satellite-three"><span></span></div>
+                  <div className="art-satellite satellite-four"><span></span></div>
+                  <div className="art-particle particle-one"></div>
+                  <div className="art-particle particle-two"></div>
+                  <div className="art-particle particle-three"></div>
                 </div>
 
               </div>
@@ -940,9 +851,6 @@ function Home({ setPage }) {
 
               <div className="cta-floating-card">
 
-                <span>
-                  ✓
-                </span>
 
                 <div>
                   <strong>
@@ -965,223 +873,7 @@ function Home({ setPage }) {
       </section>
 
 
-      {/* =========================
-          FOOTER
-      ========================= */}
 
-      <footer className="footer-section">
-
-        <div className="container">
-
-          <div className="row g-4">
-
-            {/* BRAND */}
-
-            <div className="col-lg-4">
-
-              <div className="footer-brand">
-
-                <button
-                  className="footer-logo"
-                  onClick={() => setPage("home")}
-                >
-                  <span className="brand-icon">
-                    AI
-                  </span>
-
-                  <span className="brand-name">
-                    Hire<span>AI</span>
-                  </span>
-                </button>
-
-                <p className="footer-description">
-                  An AI-powered hiring platform designed to
-                  connect talented people with meaningful
-                  opportunities.
-                </p>
-
-                <div className="footer-socials">
-
-                  <a
-                    href="#"
-                    aria-label="LinkedIn"
-                  >
-                    in
-                  </a>
-
-                  <a
-                    href="#"
-                    aria-label="GitHub"
-                  >
-                    GH
-                  </a>
-
-                </div>
-
-              </div>
-
-            </div>
-
-
-            {/* PLATFORM */}
-
-            <div className="col-6 col-lg-2">
-
-              <h6>
-                Platform
-              </h6>
-
-              <button
-                onClick={() => setPage("jobs")}
-              >
-                Jobs
-              </button>
-
-              <button
-                onClick={() => setPage("signup")}
-              >
-                Get Started
-              </button>
-
-              <button
-                onClick={() => setPage("login")}
-              >
-                Login
-              </button>
-
-              <button
-                onClick={() => setPage("dashboard")}
-              >
-                Dashboard
-              </button>
-
-            </div>
-
-
-            {/* PRODUCT */}
-
-            <div className="col-6 col-lg-2">
-
-              <h6>
-                Product
-              </h6>
-
-              <a href="#features">
-                Features
-              </a>
-
-              <a href="#how-it-works">
-                How It Works
-              </a>
-
-              <a href="#pricing">
-                Pricing
-              </a>
-
-              <a href="#faq">
-                FAQ
-              </a>
-
-            </div>
-
-
-            {/* CATEGORIES */}
-
-            <div className="col-6 col-lg-2">
-
-              <h6>
-                Categories
-              </h6>
-
-              <button
-                onClick={() => setPage("jobs")}
-              >
-                Development
-              </button>
-
-              <button
-                onClick={() => setPage("jobs")}
-              >
-                Data & AI
-              </button>
-
-              <button
-                onClick={() => setPage("jobs")}
-              >
-                Design
-              </button>
-
-              <button
-                onClick={() => setPage("jobs")}
-              >
-                Customer Support
-              </button>
-
-            </div>
-
-
-            {/* MORE JOBS */}
-
-            <div className="col-6 col-lg-2">
-
-              <h6>
-                More Jobs
-              </h6>
-
-              <button
-                onClick={() => setPage("jobs")}
-              >
-                Amazon
-              </button>
-
-              <button
-                onClick={() => setPage("jobs")}
-              >
-                Teaching
-              </button>
-
-              <button
-                onClick={() => setPage("jobs")}
-              >
-                Data Entry
-              </button>
-
-              <button
-                onClick={() => setPage("jobs")}
-              >
-                Marketing
-              </button>
-
-            </div>
-
-          </div>
-
-
-          {/* FOOTER BOTTOM */}
-
-          <div className="footer-bottom">
-
-            <p>
-              © 2026 HireAI. All rights reserved.
-            </p>
-
-            <div>
-
-              <span>
-                Privacy
-              </span>
-
-              <span>
-                Terms
-              </span>
-
-            </div>
-
-          </div>
-
-        </div>
-
-      </footer>
 
     </div>
   );

@@ -11013,8 +11013,8 @@ body {
 }
 
 .job-card-type {
-  background: #edecf8;
-  color: #0d645e;
+  background: #f0fdfa;
+  color: #115e59;
 
   padding: 6px 10px;
   border-radius: 20px;
@@ -11058,6 +11058,11 @@ body {
   font-size: 14px;
   line-height: 1.7;
   margin: 14px 0;
+  min-height: 6.8em;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
 }
 
 .job-skills {
@@ -11069,7 +11074,7 @@ body {
 }
 
 .job-skills span {
-  background: #eeeef8;
+  background: #f0fdfa;
   color: #475569;
 
   padding: 6px 9px;
@@ -11094,13 +11099,17 @@ body {
 .job-card-bottom small {
   display: block;
   color: #91959d;
-  font-size: 9px;
-  margin-bottom: 3px;
+  font-size: 10px;
+  line-height: 1.4;
+  margin-bottom: 5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
 .job-card-bottom strong {
   color: #475569;
-  font-size: 11px;
+  font-size: 13px;
+  line-height: 1.4;
 }
 
 .job-card-bottom button {
@@ -15044,6 +15053,40 @@ footer .brand-mark span {
   }
 }
 
+/* Subtle page and card entrance motion */
+.hero-copy {
+  animation: fadeUp 760ms var(--ease) both;
+}
+
+.section-heading {
+  animation: fadeUp 680ms var(--ease) both;
+}
+
+.feature-card,
+.category-card,
+.step-card,
+.job-preview-card,
+.pricing-card,
+.benefit-card {
+  animation: card-in 620ms var(--ease) backwards;
+}
+
+.row > [class*="col"]:nth-child(2) > :is(.feature-card, .category-card, .step-card, .job-preview-card, .pricing-card, .benefit-card) {
+  animation-delay: 90ms;
+}
+
+.row > [class*="col"]:nth-child(3) > :is(.feature-card, .category-card, .step-card, .job-preview-card, .pricing-card, .benefit-card) {
+  animation-delay: 180ms;
+}
+
+.row > [class*="col"]:nth-child(4) > :is(.feature-card, .category-card, .step-card, .job-preview-card, .pricing-card, .benefit-card) {
+  animation-delay: 270ms;
+}
+
+.cta-floating-card {
+  animation: float 4.8s ease-in-out infinite;
+}
+
 @media(prefers-reduced-motion:reduce) {
 
   *,
@@ -15054,4 +15097,246 @@ footer .brand-mark span {
     animation-iteration-count: 1 !important;
     transition-duration: .01ms !important
   }
+
+  .hero-copy,
+  .section-heading,
+  .feature-card,
+  .category-card,
+  .step-card,
+  .job-preview-card,
+  .pricing-card,
+  .benefit-card,
+  .cta-floating-card {
+    animation: none !important;
+  }
+}
+
+/* Shared footer for every app page */
+.site-footer-shell .footer-section {
+  display: block;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding-top: 48px;
+  border-top: 0;
+  background:
+    radial-gradient(circle at 90% 0%, rgba(18, 165, 148, 0.14), transparent 34%),
+    #0b1020;
+}
+
+.site-footer-shell {
+  width: 100%;
+  margin: 0;
+}
+
+.site-footer-shell .footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  margin-bottom: 44px;
+  padding: 30px 34px;
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 20px;
+  background: linear-gradient(115deg, rgba(15, 118, 110, 0.3), rgba(245, 158, 11, 0.1));
+}
+
+.site-footer-shell .footer-eyebrow {
+  color: #5eead4;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+}
+
+.site-footer-shell .footer-top h2 {
+  margin: 8px 0;
+  color: #fff;
+  font-size: clamp(1.45rem, 3vw, 2.15rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.site-footer-shell .footer-top p {
+  margin: 0;
+  color: #cbd5e1;
+}
+
+.site-footer-shell .footer-cta {
+  flex: 0 0 auto;
+  padding: 12px 19px;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(120deg, #0f766e, #12a594 65%, #f59e0b);
+  color: #fff;
+  font: inherit;
+  font-weight: 800;
+  box-shadow: 0 12px 28px -12px rgba(18, 165, 148, 0.8);
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.site-footer-shell .footer-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px -12px rgba(18, 165, 148, 0.9);
+}
+
+.site-footer-shell .footer-links-row {
+  padding-bottom: 10px;
+}
+
+.site-footer-shell .footer-logo .brand-name span {
+  background: linear-gradient(120deg, #5eead4, #fbbf24);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.site-footer-shell .footer-bottom {
+  margin-top: 30px;
+}
+
+@media (max-width: 767.98px) {
+  .site-footer-shell .footer-top {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 24px;
+  }
+
+  .site-footer-shell .footer-cta {
+    width: 100%;
+  }
+}
+
+/* Abstract opportunity illustration */
+.home-page .opportunity-art {
+  position: relative;
+  display: grid;
+  min-height: 470px;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 30px;
+  background:
+    radial-gradient(circle at 18% 82%, rgba(20, 184, 166, 0.19), transparent 32%),
+    linear-gradient(145deg, #123d3a, #0b2628 70%);
+  box-shadow: 0 34px 70px -32px rgba(15, 61, 58, 0.7);
+}
+
+.home-page .art-glow {
+  position: absolute;
+  width: 250px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(20, 184, 166, 0.5), rgba(245, 158, 11, 0.48));
+  filter: blur(45px);
+  opacity: 0.7;
+  animation: art-glow-pulse 6s ease-in-out infinite alternate;
+}
+
+.home-page .art-orbit {
+  position: absolute;
+  width: 72%;
+  height: 44%;
+  border: 1px solid rgba(153, 246, 228, 0.35);
+  border-radius: 50%;
+  box-shadow: 0 0 28px rgba(45, 212, 191, 0.08);
+}
+
+.home-page .art-orbit-wide {
+  animation: art-orbit-spin 24s linear infinite;
+}
+
+.home-page .art-orbit-tall {
+  width: 44%;
+  height: 72%;
+  border-color: rgba(251, 191, 36, 0.36);
+  transform: rotate(45deg);
+  animation: art-orbit-spin-reverse 30s linear infinite;
+}
+
+.home-page .art-center {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  width: 128px;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 38px;
+  background: linear-gradient(145deg, #0f766e, #12a594 58%, #f59e0b);
+  box-shadow: 0 20px 60px rgba(20, 184, 166, 0.3), inset 0 1px rgba(255, 255, 255, 0.45);
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 900;
+  letter-spacing: -0.08em;
+  transform: rotate(-8deg);
+  animation: art-center-float 5s ease-in-out infinite;
+}
+
+.home-page .art-satellite {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  width: 54px;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  border-radius: 19px;
+  background: rgba(255, 255, 255, 0.13);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.17);
+  animation: art-center-float 4s ease-in-out infinite;
+}
+
+.home-page .art-satellite span {
+  width: 13px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #5eead4;
+  box-shadow: 0 0 18px rgba(94, 234, 212, 0.85);
+}
+
+.home-page .satellite-one { top: 19%; left: 21%; }
+.home-page .satellite-two { top: 23%; right: 17%; animation-delay: -1s; }
+.home-page .satellite-three { right: 20%; bottom: 20%; animation-delay: -2s; }
+.home-page .satellite-four { bottom: 18%; left: 17%; animation-delay: -3s; }
+.home-page .satellite-two span { background: #fbbf24; box-shadow: 0 0 18px rgba(251, 191, 36, 0.85); }
+.home-page .satellite-three span { background: #fb923c; box-shadow: 0 0 18px rgba(251, 146, 60, 0.85); }
+
+.home-page .art-particle {
+  position: absolute;
+  width: 7px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 14px rgba(255, 255, 255, 0.8);
+}
+
+.home-page .particle-one { top: 16%; right: 37%; }
+.home-page .particle-two { bottom: 30%; left: 12%; width: 5px; }
+.home-page .particle-three { right: 12%; bottom: 42%; width: 4px; }
+
+@keyframes art-orbit-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes art-orbit-spin-reverse {
+  from { transform: rotate(45deg); }
+  to { transform: rotate(-315deg); }
+}
+
+@keyframes art-center-float {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -8px; }
+}
+
+@keyframes art-glow-pulse {
+  from { transform: scale(0.88); opacity: 0.5; }
+  to { transform: scale(1.12); opacity: 0.8; }
+}
+
+@media (max-width: 575.98px) {
+  .home-page .opportunity-art { min-height: 410px; }
+  .home-page .art-orbit { width: 82%; }
+  .home-page .art-orbit-tall { width: 55%; height: 76%; }
+  .home-page .art-center { width: 108px; border-radius: 32px; }
+  .home-page .art-satellite { width: 46px; border-radius: 16px; }
 }

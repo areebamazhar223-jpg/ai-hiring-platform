@@ -1,6 +1,22 @@
 import { useEffect, useMemo, useState } from "react";
 import { getJobs } from "../services/api";
 
+function getJobSummary(description = "") {
+  const summary = description
+    .split(/#{1,6}\s*(?:key responsibilities|required skills|qualifications|benefits)/i)[0]
+    .replace(/\*\*/g, "")
+    .replace(/#{1,6}\s*/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+
+  if (summary.length <= 190) return summary;
+  return `${summary.slice(0, 187).trimEnd()}…`;
+}
+
+function formatJobType(jobType = "Flexible") {
+  return jobType.replace(/\bonsite\b/i, "On-site");
+}
+
 function Jobs({ setPage, setSelectedJob }) {
   const [jobs, setJobs] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -312,7 +328,7 @@ function Jobs({ setPage, setSelectedJob }) {
 
                       <div className="job-card-type">
 
-                        {job.job_type || "Job"}
+                        {formatJobType(job.job_type || "Job")}
 
                       </div>
 
@@ -340,7 +356,7 @@ function Jobs({ setPage, setSelectedJob }) {
 
                     <p className="job-description">
 
-                      {job.description}
+                      {getJobSummary(job.description)}
 
                     </p>
 
@@ -367,7 +383,7 @@ function Jobs({ setPage, setSelectedJob }) {
                         </small>
 
                         <strong>
-                          {job.job_type || "Flexible"}
+                          {formatJobType(job.job_type || "Flexible")}
                         </strong>
 
                       </div>
